@@ -4,17 +4,25 @@
 
 Ouvrez le [projet de départ sur les clients](telechargements/classification-clients.zip). Les cinq capsules suivent la décision de l’équipe de fidélisation, depuis les informations disponibles avant le départ jusqu’au nombre de contacts à prévoir. La [démonstration R](../../modules/semaine-10-classification-modeles-avances/demonstrations.llms.md#preparation) accompagne chaque calcul. Chaque production est celle de l’accueil et de la diapositive de production correspondante : réalisez-la une seule fois dans le rapport guidé.
 
-Les cinq capsules et la synthèse sont regroupées dans le [lot PDF des cinq capsules et des notes de cours](telechargements/module-10-pdf-2026-11-20-tournage.zip).
+Le [lot PDF pour tablette](telechargements/module-10-pdf-2026-12-01-annote.zip) réunit les cinq diaporamas, leurs versions annotées et les notes de cours.
 
 ## Capsule 1 - Définir la cible et les partitions
+
+## Vidéo
+
+[Ouvrir la capsule 1 sur YouTube](https://www.youtube.com/watch?v=mq_cBNIERas)
 
 ## PDF
 
 [Ouvrir le PDF](media/pdf/capsule-01-support.pdf) · [Télécharger le PDF](media/pdf/capsule-01-support.pdf)
 
+## PDF annoté
+
+[Ouvrir le PDF annoté](media/pdf/capsule-01-support-annote.pdf) · [Télécharger le PDF annoté](media/pdf/capsule-01-support-annote.pdf)
+
 ## HTML
 
-[Ouvrir le diaporama HTML](media/qmd/capsule-01-support.llms.md)
+[Ouvrir les diapositives](media/qmd/capsule-01-support.llms.md) · [Télécharger les diapositives](media/qmd/capsule-01-support.llms.md)
 
 ### Activité 10.1
 
@@ -34,13 +42,21 @@ Auto-vérification : Je définis un départ observable dans les 90 jours. Je vé
 
 ## Capsule 2 - Estimer et interpréter
 
+## Vidéo
+
+[Ouvrir la capsule 2 sur YouTube](https://www.youtube.com/watch?v=AbdndUwPwOk)
+
 ## PDF
 
 [Ouvrir le PDF](media/pdf/capsule-02-support.pdf) · [Télécharger le PDF](media/pdf/capsule-02-support.pdf)
 
+## PDF annoté
+
+[Ouvrir le PDF annoté](media/pdf/capsule-02-support-annote.pdf) · [Télécharger le PDF annoté](media/pdf/capsule-02-support-annote.pdf)
+
 ## HTML
 
-[Ouvrir le diaporama HTML](media/qmd/capsule-02-support.llms.md)
+[Ouvrir les diapositives](media/qmd/capsule-02-support.llms.md) · [Télécharger les diapositives](media/qmd/capsule-02-support.llms.md)
 
 ### Activité 10.2
 
@@ -60,13 +76,21 @@ Auto-vérification : Je distingue une cote d’une probabilité. Je nomme la ré
 
 ## Capsule 3 - Lire une matrice de confusion
 
+## Vidéo
+
+[Ouvrir la capsule 3 sur YouTube](https://www.youtube.com/watch?v=gUOPkTyoHF8)
+
 ## PDF
 
 [Ouvrir le PDF](media/pdf/capsule-03-support.pdf) · [Télécharger le PDF](media/pdf/capsule-03-support.pdf)
 
+## PDF annoté
+
+[Ouvrir le PDF annoté](media/pdf/capsule-03-support-annote.pdf) · [Télécharger le PDF annoté](media/pdf/capsule-03-support-annote.pdf)
+
 ## HTML
 
-[Ouvrir le diaporama HTML](media/qmd/capsule-03-support.llms.md)
+[Ouvrir les diapositives](media/qmd/capsule-03-support.llms.md) · [Télécharger les diapositives](media/qmd/capsule-03-support.llms.md)
 
 ### Activité 10.3
 
@@ -86,13 +110,21 @@ Auto-vérification : Je vérifie la classe positive. Je distingue faux positifs 
 
 ## Capsule 4 - Choisir une règle avant le test
 
+## Vidéo
+
+[Ouvrir la capsule 4 sur YouTube](https://www.youtube.com/watch?v=CGABpuTvq3o)
+
 ## PDF
 
 [Ouvrir le PDF](media/pdf/capsule-04-support.pdf) · [Télécharger le PDF](media/pdf/capsule-04-support.pdf)
 
+## PDF annoté
+
+[Ouvrir le PDF annoté](media/pdf/capsule-04-support-annote.pdf) · [Télécharger le PDF annoté](media/pdf/capsule-04-support-annote.pdf)
+
 ## HTML
 
-[Ouvrir le diaporama HTML](media/qmd/capsule-04-support.llms.md)
+[Ouvrir les diapositives](media/qmd/capsule-04-support.llms.md) · [Télécharger les diapositives](media/qmd/capsule-04-support.llms.md)
 
 ### Activité 10.4
 
@@ -112,13 +144,21 @@ Auto-vérification : Je fixe les coûts et les seuils avant la comparaison. Je n
 
 ## Capsule 5 - Évaluer et recommander
 
+## Vidéo
+
+[Ouvrir la capsule 5 sur YouTube](https://www.youtube.com/watch?v=LnF7rveeBXA)
+
 ## PDF
 
 [Ouvrir le PDF](media/pdf/capsule-05-support.pdf) · [Télécharger le PDF](media/pdf/capsule-05-support.pdf)
 
+## PDF annoté
+
+[Ouvrir le PDF annoté](media/pdf/capsule-05-support-annote.pdf) · [Télécharger le PDF annoté](media/pdf/capsule-05-support-annote.pdf)
+
 ## HTML
 
-[Ouvrir le diaporama HTML](media/qmd/capsule-05-support.llms.md)
+[Ouvrir les diapositives](media/qmd/capsule-05-support.llms.md) · [Télécharger les diapositives](media/qmd/capsule-05-support.llms.md)
 
 ### Activité 10.5
 

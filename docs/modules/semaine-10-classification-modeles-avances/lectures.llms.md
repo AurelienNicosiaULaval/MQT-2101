@@ -1,6 +1,6 @@
 # Lectures - Module 10
 
-Lisez ces repères en parallèle avec les démonstrations et les exercices. Les pages expliquent le socle sans supposer qu’une vidéo est disponible.
+Ces lectures accompagnent les [cinq capsules](../../modules/semaine-10-classification-modeles-avances/capsules.llms.md), les démonstrations et les exercices.
 
 ## Quand utiliser chaque lecture ?
 

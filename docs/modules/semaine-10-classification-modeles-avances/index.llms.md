@@ -145,9 +145,9 @@ Dans le rapport guidé, présentez la cible et les partitions, les probabilités
 
 ## Ressources du module
 
-Les cinq capsules et la synthèse sont regroupées dans le [lot PDF des cinq capsules et des notes de cours](telechargements/module-10-pdf-2026-11-20-tournage.zip).
+Le [lot PDF pour tablette](telechargements/module-10-pdf-2026-12-01-annote.zip) réunit les cinq diaporamas, leurs versions annotées et les notes de cours.
 
-[CapsulesCinq supports PDF et HTML avec leurs activités guidées.](capsules.llms.md) [Notes de coursRetrouver les définitions et les exemples chiffrés.](notes-cours.llms.md) [Démonstrations RReproduire les probabilités et comparer deux règles de ciblage.](demonstrations.llms.md) [Exercices et corrigésChoisir des interventions dans quatre succursales et vérifier sa réponse.](exercices.llms.md) [LecturesRelire une notion en français et vérifier sa compréhension.](lectures.llms.md)
+[CapsulesCinq vidéos, leurs diaporamas et les PDF annotés.](capsules.llms.md) [Notes de coursRetrouver les définitions et les exemples chiffrés.](notes-cours.llms.md) [Démonstrations RReproduire les probabilités et comparer deux règles de ciblage.](demonstrations.llms.md) [Exercices et corrigésChoisir des interventions dans quatre succursales et vérifier sa réponse.](exercices.llms.md) [LecturesRelire une notion en français et vérifier sa compréhension.](lectures.llms.md)
 
 - Notes de synthèse [HTML](notes-cours.llms.md) et [PDF](media/pdf/notes-cours.pdf).
 - [Démonstration complète](telechargements/demonstration-classification.zip), [corrigé du transfert](telechargements/corrige-service.zip) et [cahier facultatif](telechargements/complements-classification.zip).
