@@ -1,56 +1,56 @@
 # Questionnaire formatif - Prévision et classification
 
-## Mode d’emploi
+## Avant de commencer
 
-Répondez sans notes ni IA au premier essai. Consultez ensuite les rétroactions et créez une liste de trois notions à reprendre. Ce questionnaire est formatif et non évalué.
+Répondez une première fois sans notes ni IA. Ouvrez ensuite les réponses et notez trois notions à reprendre. Ce questionnaire ne compte pas dans la note du cours.
 
 ## 1. Fréquence et horizon
 
-Une série mensuelle doit soutenir une commande livrée dans trois mois. Quel horizon minimal faut-il étudier?
+À la fin d’avril, un magasin doit fixer la quantité à commander pour juillet. Les ventes sont relevées par mois. Quel horizon faut-il utiliser pour évaluer les prévisions qui guideront cette commande?
 
 > **TIP:**
 >
-> Au moins trois mois. La cible et l’origine doivent aussi être précisées.
+> Trois mois séparent la fin d’avril du mois de juillet. Il faut donc vérifier comment la méthode prévoit les ventes à trois mois d’horizon.
 
 ## 2. Tendance ou saisonnalité
 
-Les ventes augmentent progressivement depuis quatre ans et culminent chaque décembre. Nommez les deux structures.
+Les ventes augmentent progressivement depuis quatre ans et culminent chaque décembre. Comment distingueriez-vous la tendance du mouvement saisonnier sur un graphique?
 
 > **TIP:**
 >
-> Une tendance croissante et une saisonnalité annuelle avec niveau élevé en décembre.
+> Comparez d’abord les mois de décembre entre eux pour voir si les ventes progressent d’une année à l’autre. Puis comparez décembre aux autres mois de chaque année pour repérer le sommet saisonnier.
 
 ## 3. Fuite temporelle
 
-Pourquoi une séparation aléatoire des mois est-elle inadéquate pour évaluer une prévision réelle?
+Pour tester une méthode sur les ventes de juin, une analyste l’a ajustée sur des mois tirés au hasard, dont juillet et août de la même année. Pourrait-elle reproduire cette démarche à la fin de mai?
 
 > **TIP:**
 >
-> Elle peut utiliser des mois futurs pour entraîner un modèle évalué sur des mois antérieurs et ne reproduit pas l’information disponible au point d’origine.
+> Non. À la fin de mai, les ventes de juillet et d’août sont inconnues. Il faut refaire l’ajustement avec les données disponibles au plus tard à la fin de mai, puis comparer la prévision obtenue aux ventes de juin.
 
 ## 4. Moyenne mobile
 
-Que change une fenêtre de 12 semaines comparativement à une fenêtre de 4 semaines?
+On ajoute 12 commandes au relevé de la dernière semaine pour corriger un oubli. De combien la prévision augmente-t-elle si elle repose sur la moyenne des quatre dernières semaines? Et sur celle des douze dernières?
 
 > **TIP:**
 >
-> Elle lisse davantage et réagit plus lentement aux changements récents.
+> La moyenne sur quatre semaines augmente de 3 commandes et celle sur douze semaines, d’une seule. La dernière semaine pèse trois fois plus dans la première moyenne.
 
 ## 5. MAE et RMSE
 
-Les erreurs absolues de la méthode A sont 0, 0, 0 et 20; celles de la méthode B sont 5, 5, 5 et 5. Calculez la MAE et la RMSE de chaque méthode. Quelle mesure distingue ici la grande erreur?
+Les erreurs absolues sont de 0, 0, 0 et 20 unités pour A, et de 5 unités à chacune des quatre dates pour B. Calculez la MAE et la RMSE de chaque méthode. Quelle mesure distingue ici la grande erreur?
 
 > **TIP:**
 >
-> Les deux MAE valent 5. La RMSE de A vaut 10 et celle de B vaut 5 : la RMSE distingue ici la grande erreur, car elle utilise les carrés des écarts. Une erreur maximale plus grande ne suffit toutefois pas, à elle seule, à garantir une RMSE plus élevée.
+> Les deux méthodes s’écartent en moyenne de 5 unités en valeur absolue. Pour A, la RMSE vaut $`\sqrt{400/4}=10`$ unités. Pour B, elle vaut $`\sqrt{100/4}=5`$ unités. Les carrés donnent plus de poids à l’écart de 20 unités.
 
 ## 6. Biais
 
-Avec `erreur = observé - prévu`, un biais moyen positif indique quoi?
+Chaque jour pendant un mois, un magasin a comparé le nombre de commandes reçues à sa prévision. L’erreur moyenne est de +4 commandes, avec la convention « observé moins prévu ». Cela veut-il dire que le magasin a sous-estimé la demande de quatre commandes chaque jour?
 
 > **TIP:**
 >
-> Une tendance moyenne à sous-prévoir.
+> On a prévu quatre commandes de moins que la demande réelle, en moyenne par jour. Certains jours, on a pu en prévoir trop. Le signe et la taille de chaque erreur restent inconnus.
 
 ## 7. Variable externe
 
@@ -58,47 +58,47 @@ Avec `erreur = observé - prévu`, un biais moyen positif indique quoi?
 
 > **TIP:**
 >
-> Non pour sa valeur de février : elle n’est pas encore disponible à l’origine. On peut envisager une prévision ou un scénario pour cette valeur, ou une valeur passée déjà publiée, à condition de vérifier sa date de disponibilité et sa pertinence.
+> À la fin de janvier, la valeur de février reste inconnue. On peut faire une prévision conditionnelle en indiquant quelle valeur on suppose pour février. On peut aussi ajuster un modèle qui utilise la dernière valeur publiée, en respectant son délai de publication à chaque date de prévision.
 
 ## 8. Autocorrélation
 
-Des résidus positifs sont fréquemment suivis de résidus positifs. Que suggère ce motif?
+L’ACF de résidus quotidiens montre une autocorrélation positive au retard 1, au-dessus de la bande indicative. Comment la liriez-vous? Que regarderiez-vous dans le registre avant de modifier le modèle?
 
 > **TIP:**
 >
-> Une autocorrélation positive et une structure temporelle non captée par le modèle.
+> Un résidu supérieur à la moyenne tend à être suivi le lendemain d’un autre résidu supérieur à la moyenne. Examinez les dates des grands écarts et cherchez, par exemple, si plusieurs jours consécutifs correspondaient à une fermeture partielle. La barre seule ne permet pas d’en établir la cause.
 
 ## 9. Classe positive
 
-Dans une analyse de départ client, pourquoi faut-il définir explicitement la classe positive?
+Une entreprise cherche à repérer les clients qui vont la quitter. Quel événement doit-elle définir comme positif? À quoi correspond alors un faux négatif?
 
 > **TIP:**
 >
-> Les mesures comme sensibilité et précision dépendent de l’événement considéré positif. Ici, il s’agit normalement du départ à détecter.
+> Le départ est l’événement positif. Un faux négatif est un client qui quitte l’entreprise alors que la règle ne l’avait pas signalé.
 
 ## 10. Seuil
 
-Quel effet général produit une diminution du seuil de classification?
+Une équipe signale les dossiers dont le score atteint le seuil. Elle abaisse ce seuil de 0,70 à 0,60 sur la même liste de dossiers. La sensibilité augmentera-t-elle nécessairement?
 
 > **TIP:**
 >
-> Davantage de cas sont classés positifs. La sensibilité augmente souvent, mais les faux positifs et la capacité nécessaire peuvent augmenter aussi.
+> Les dossiers déjà signalés le restent. Si la liste contient des cas positifs, la sensibilité augmente seulement si au moins l’un d’eux a un score compris entre 0,60 inclus et 0,70 exclu. Si les nouvelles alertes sont toutes fausses, l’équipe aura plus de travail pour la même sensibilité.
 
 ## 11. Exactitude trompeuse
 
-Seulement 5 % des cas sont positifs. Une règle qui prédit toujours « négatif » obtient quelle exactitude et quelle sensibilité?
+Sur 100 dossiers, cinq présentent une anomalie. Une règle les classe tous comme normaux. Combien de dossiers classe-t-elle correctement? Quelle est sa sensibilité si l’anomalie est la classe positive?
 
 > **TIP:**
 >
-> Exactitude de 95 %, mais sensibilité de 0 %. La règle est inutile pour détecter les cas positifs.
+> La règle classe correctement les 95 dossiers normaux. Son exactitude est donc de 95 %. Elle ne repère aucune des cinq anomalies, ce qui donne une sensibilité de 0/5, soit 0 %.
 
 ## 12. Décision finale
 
-Une méthode réduit la MAE de 2 %, mais double le coût de maintenance et exige une variable future incertaine. Formulez une décision prudente.
+Un fournisseur annonce une réduction de 2 % de la MAE. Son logiciel coûte deux fois plus cher à entretenir et son essai utilise la météo observée après la date de prévision. Quelle vérification demanderiez-vous avant de signer?
 
 > **TIP:**
 >
-> La réponse compare le gain à son incertitude et aux coûts. Elle peut retenir la méthode simple, demander une validation supplémentaire ou utiliser des scénarios plutôt que présenter le gain comme certain.
+> Demandez un essai sur les mêmes nouvelles dates pour les deux méthodes, avec les bulletins météo disponibles au moment de prévoir. Si l’avantage se maintient, chiffrez ce qu’il fait économiser avant de le comparer au surcoût d’entretien. Une baisse de 2 % de la MAE ne donne pas, à elle seule, l’économie en dollars.
 
 > **NOTE:**
 >

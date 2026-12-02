@@ -360,7 +360,7 @@ transition_checks <- c(
   "semaine-09-variables-externes-autocorrelation/index.qmd" = "Le module 08 a introduit",
   "semaine-10-classification-modeles-avances/index.qmd" = "parcours-anticipe",
   "atelier-03-series-chronologiques/index.qmd" = "Point de contrôle du mini-rapport 2",
-  "atelier-04-recapitulation/index.qmd" = "la séance prépare la synthèse et le final"
+  "atelier-04-recapitulation/index.qmd" = "../preparation-examen-final/index.qmd"
 )
 
 for (path in names(transition_checks)) {

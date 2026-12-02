@@ -1,0 +1,16 @@
+# Lectures ciblées pour la révision
+
+Choisissez la ligne qui correspond à votre difficulté. Après avoir relu le passage indiqué, fermez vos notes et reprenez l’exercice de la dernière colonne.
+
+| Si vous hésitez sur… | Lecture du cours | Question à garder en tête | À refaire sans aide |
+|:---|:---|:---|:---|
+| L’origine et l’horizon | Module 06. [Définir la prévision](../../modules/semaine-06-series-chronologiques-intro/lectures.llms.md#lecture-1) et [choisir une référence](../../modules/semaine-06-series-chronologiques-intro/lectures.llms.md#lecture-4) | À quelle date fait-on la prévision? Pour quelle date veut-on un résultat? | Dessinez la ligne du temps de la [question 1](../../modules/preparation-examen-final/pratique.llms.md#q1). |
+| Le lissage et le coût des erreurs | Module 07. [Lissage exponentiel](../../modules/semaine-07-lissage/lectures.llms.md#lecture-2) et [mesures de perte](../../modules/semaine-07-lissage/lectures.llms.md#lecture-3) | Quel poids reçoit la dernière observation? Quelle erreur coûte le plus cher? | Refaites les [mini-cas B](../../modules/preparation-examen-final/exercices.llms.md#b) et [C](../../modules/preparation-examen-final/exercices.llms.md#c). |
+| L’effet d’un jour férié | Module 08. [Tendance et calendrier](../../modules/semaine-08-tendance-saisonnalite/lectures.llms.md#lecture-2) | Entre deux jours consécutifs, qu’est-ce qui change en plus de l’indicateur? | Retrouvez les deux termes de l’écart à la [question 5](../../modules/preparation-examen-final/pratique.llms.md#q5). |
+| Une méthode évaluée avec des données connues trop tard ou des résidus liés dans le temps | Module 09. [Information disponible](../../modules/semaine-09-variables-externes-autocorrelation/lectures.llms.md#lecture-1) et [lecture des résidus](../../modules/semaine-09-variables-externes-autocorrelation/lectures.llms.md#lecture-3) | Quelles données étaient connues au moment de la commande? À quelle durée correspond le retard? | Reprenez l’évaluation de la [question 7](../../modules/preparation-examen-final/pratique.llms.md#q7) ou les résidus de la [question 8](../../modules/preparation-examen-final/pratique.llms.md#q8). |
+| La signification d’un intervalle | Module 06. [Communiquer l’incertitude](../../modules/semaine-06-series-chronologiques-intro/lectures.llms.md#lecture-6) | Quelle quantité essaie-t-on d’encadrer? Quelle est la largeur de l’intervalle? Est-elle utile pour décider? | Conseillez le responsable de la [patinoire](../../modules/preparation-examen-final/exercices.llms.md#h). |
+| Les mesures de classification | Module 10. [Matrice de confusion](../../modules/semaine-10-classification-modeles-avances/lectures.llms.md#lecture-3) et [choix du seuil](../../modules/semaine-10-classification-modeles-avances/lectures.llms.md#lecture-4) | Quel groupe sert de dénominateur? Combien de dossiers l’équipe devra-t-elle traiter? | Reconstituez la matrice de la [question 9](../../modules/preparation-examen-final/pratique.llms.md#q9). |
+
+Pour un autre diagnostic, utilisez le [questionnaire formatif sur les séries et la classification](../../evaluations/questionnaire-series-chronologiques.llms.md).
+
+[Accueil du module](../../modules/preparation-examen-final/index.llms.md)

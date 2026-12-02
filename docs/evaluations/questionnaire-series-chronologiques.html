@@ -1538,7 +1538,7 @@ const initMatch = () => ({
   i: 0,
   lohisByNode: new Map()
 })
-/**
+/** 
  * keeps track of the start (lo) and end (hi) index of the match per node (leaf)
  * note: mutates the contents of `matchContext`
  */
@@ -1550,16 +1550,16 @@ const advanceMatch = (leaf, leafi, matchContext) => {
   matchContext.lohisByNode.set(leaf, { lo: curLoHi?.lo ?? leafi, hi: leafi })
 }
 /**
- * Finds all non-overlapping matches for a search string in the document.
+ * Finds all non-overlapping matches for a search string in the document. 
  * The search string may be split between multiple consecutive leaf nodes.
- *
+ * 
  * Whitespace in the search string must be present in the document to match, but
  * there may be addititional whitespace in the document that is ignored.
- *
+ * 
  * e.g. searching for `dogs rock` would match `dogs  \n <span> rock</span>`,
- * and would contribute the match
+ * and would contribute the match 
  * `{ i:9, els: new Map([[textNode, {lo:0, hi:8}],[spanNode,{lo:0,hi:5}]]) }`
- *
+ * 
  * @returns {Map<HTMLElement,{lo:number,hi:number}>[]}
  */
 function searchMatches(inSearch, el) {
@@ -1604,7 +1604,7 @@ function searchMatches(inSearch, el) {
   return matches
 }
 
-/**
+/** 
  * e.g. `markMatches(myTextNode, [[0,5],[12,15]])` would wrap the
  * character sequences in myTextNode from 0-5 and 12-15 in marks.
  * Its important to mark all sequences in a text node at once
@@ -1666,7 +1666,7 @@ function scrollToFirstVisibleMatch(mainEl) {
  *
  * arrayMapPush(m, 'dog', 'Max')
  * console.log(m) // Map { dog->['Max'] }
- *
+ * 
  * arrayMapPush(m, 'dog', 'Samba')
  * arrayMapPush(m, 'cat', 'Scruffle')
  * console.log(m) // Map { dog->['Max', 'Samba'], cat->['Scruffle'] }
@@ -1680,7 +1680,7 @@ const arrayMapPush = (map, key, item) => {
 // copy&paste any string from a quarto page and
 // this should find that string in the page and highlight it.
 // exception: text that starts outside/inside a tabset and ends
-// inside/outside that tabset.
+// inside/outside that tabset. 
 function highlight(searchStr, el) {
   const matches = searchMatches(searchStr, el);
 
@@ -6861,147 +6861,151 @@ display: none;
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link" href="../index.html">
+    <a class="nav-link" href="../index.html"> 
 <span class="menu-text">Accueil</span></a>
-  </li>
+  </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../plan-de-cours.html">
+    <a class="nav-link" href="../plan-de-cours.html"> 
 <span class="menu-text">Plan de cours</span></a>
-  </li>
+  </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../calendrier.html">
+    <a class="nav-link" href="../calendrier.html"> 
 <span class="menu-text">Calendrier</span></a>
-  </li>
+  </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../installation.html">
+    <a class="nav-link" href="../installation.html"> 
 <span class="menu-text">Installation</span></a>
-  </li>
+  </li>  
   <li class="nav-item dropdown ">
     <a class="nav-link dropdown-toggle" href="#" id="nav-menu-modules-et-ateliers" role="link" data-bs-toggle="dropdown" aria-expanded="false">
  <span class="menu-text">Modules et ateliers</span>
     </a>
-    <ul class="dropdown-menu" aria-labelledby="nav-menu-modules-et-ateliers">
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-modules-et-ateliers">    
         <li>
     <a class="dropdown-item" href="../modules/semaine-01-introduction/index.html">
  <span class="dropdown-text">Module 01 - Introduction</span></a>
-  </li>
+  </li>  
         <li>
     <a class="dropdown-item" href="../modules/semaine-02-r-quarto/index.html">
  <span class="dropdown-text">Module 02 - R et Quarto</span></a>
-  </li>
+  </li>  
         <li>
     <a class="dropdown-item" href="../modules/atelier-01-r/index.html">
  <span class="dropdown-text">Atelier 01 - Explorer un tableau</span></a>
-  </li>
+  </li>  
         <li>
     <a class="dropdown-item" href="../modules/semaine-03-regression-lineaire/index.html">
  <span class="dropdown-text">Module 03 - Régression linéaire</span></a>
-  </li>
+  </li>  
         <li>
     <a class="dropdown-item" href="../modules/atelier-02-regression/index.html">
  <span class="dropdown-text">Atelier 02 - Régression</span></a>
-  </li>
+  </li>  
         <li>
     <a class="dropdown-item" href="../modules/semaine-04-regression-nonlineaire/index.html">
  <span class="dropdown-text">Module 04 - Régression non linéaire</span></a>
-  </li>
+  </li>  
         <li>
     <a class="dropdown-item" href="../modules/semaine-05-preparation-intra/index.html">
  <span class="dropdown-text">Module 05 - Préparation intra</span></a>
-  </li>
+  </li>  
         <li>
     <a class="dropdown-item" href="../modules/semaine-06-series-chronologiques-intro/index.html">
  <span class="dropdown-text">Module 06 - Séries chronologiques</span></a>
-  </li>
+  </li>  
         <li>
     <a class="dropdown-item" href="../modules/semaine-07-lissage/index.html">
  <span class="dropdown-text">Module 07 - Lissage</span></a>
-  </li>
+  </li>  
         <li>
     <a class="dropdown-item" href="../modules/semaine-08-tendance-saisonnalite/index.html">
  <span class="dropdown-text">Module 08 - Tendance et saisonnalité</span></a>
-  </li>
+  </li>  
         <li>
     <a class="dropdown-item" href="../modules/atelier-03-series-chronologiques/index.html">
  <span class="dropdown-text">Atelier 03 - Prévoir la demande</span></a>
-  </li>
+  </li>  
         <li>
     <a class="dropdown-item" href="../modules/semaine-09-variables-externes-autocorrelation/index.html">
  <span class="dropdown-text">Module 09 - Variables externes</span></a>
-  </li>
+  </li>  
         <li>
     <a class="dropdown-item" href="../modules/semaine-10-classification-modeles-avances/index.html">
  <span class="dropdown-text">Module 10 - Classification</span></a>
-  </li>
+  </li>  
         <li>
     <a class="dropdown-item" href="../modules/atelier-04-recapitulation/index.html">
- <span class="dropdown-text">Atelier 04 - Intégration</span></a>
-  </li>
+ <span class="dropdown-text">Laboratoire 04 - Examen de pratique</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../modules/preparation-examen-final/index.html">
+ <span class="dropdown-text">Préparation à l’examen final</span></a>
+  </li>  
     </ul>
   </li>
   <li class="nav-item">
-    <a class="nav-link" href="../evaluations/index.html">
+    <a class="nav-link" href="../evaluations/index.html"> 
 <span class="menu-text">Évaluations</span></a>
-  </li>
+  </li>  
   <li class="nav-item dropdown ">
     <a class="nav-link dropdown-toggle" href="#" id="nav-menu-ressources" role="link" data-bs-toggle="dropdown" aria-expanded="false">
  <span class="menu-text">Ressources</span>
     </a>
-    <ul class="dropdown-menu" aria-labelledby="nav-menu-ressources">
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-ressources">    
         <li>
     <a class="dropdown-item" href="../ressources/index.html">
  <span class="dropdown-text">Ressources - Accueil</span></a>
-  </li>
+  </li>  
         <li>
     <a class="dropdown-item" href="../ressources/lectures.html">
  <span class="dropdown-text">Lectures et ressources</span></a>
-  </li>
+  </li>  
         <li>
     <a class="dropdown-item" href="../ressources/faq.html">
  <span class="dropdown-text">Foire aux questions</span></a>
-  </li>
+  </li>  
         <li>
     <a class="dropdown-item" href="https://chatgpt.com/g/g-6a0b2ec33d948191ad25b2f247b15de1-analyse-et-modelisation-des-donnees?ref=mini">
  <span class="dropdown-text">GPT du cours</span></a>
-  </li>
+  </li>  
         <li>
     <a class="dropdown-item" href="../ressources/ia.html">
  <span class="dropdown-text">IA et apprentissage</span></a>
-  </li>
+  </li>  
         <li>
     <a class="dropdown-item" href="../ressources/declaration-ia.html">
  <span class="dropdown-text">Déclaration IA</span></a>
-  </li>
+  </li>  
         <li>
     <a class="dropdown-item" href="../ressources/gabarit-mini-rapport-1.html">
  <span class="dropdown-text">Gabarit mini-rapport 1</span></a>
-  </li>
+  </li>  
         <li>
     <a class="dropdown-item" href="../ressources/gabarit-mini-rapport-2.html">
  <span class="dropdown-text">Gabarit mini-rapport 2</span></a>
-  </li>
+  </li>  
         <li>
     <a class="dropdown-item" href="../ressources/feuille-reference.html">
  <span class="dropdown-text">Feuille de référence</span></a>
-  </li>
+  </li>  
         <li>
     <a class="dropdown-item" href="../ressources/aide-memoire-r.html">
  <span class="dropdown-text">Aide-mémoire R</span></a>
-  </li>
+  </li>  
         <li>
     <a class="dropdown-item" href="../ressources/aide-memoire-stat.html">
  <span class="dropdown-text">Aide-mémoire statistique</span></a>
-  </li>
+  </li>  
         <li>
     <a class="dropdown-item" href="../ressources/aide-memoire-modelisation.html">
  <span class="dropdown-text">Aide-mémoire modélisation</span></a>
-  </li>
+  </li>  
     </ul>
   </li>
   <li class="nav-item">
-    <a class="nav-link" href="../donnees/index.html">
+    <a class="nav-link" href="../donnees/index.html"> 
 <span class="menu-text">Données</span></a>
-  </li>
+  </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
@@ -7016,9 +7020,9 @@ display: none;
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         <nav id="TOC" role="doc-toc" class="toc-active">
     <h2 id="toc-title">Sur cette page</h2>
-
+   
   <ul>
-  <li><a href="#mode-demploi" id="toc-mode-demploi" class="nav-link active" data-scroll-target="#mode-demploi">Mode d’emploi</a></li>
+  <li><a href="#mode-demploi" id="toc-mode-demploi" class="nav-link active" data-scroll-target="#mode-demploi">Avant de commencer</a></li>
   <li><a href="#fréquence-et-horizon" id="toc-fréquence-et-horizon" class="nav-link" data-scroll-target="#fréquence-et-horizon">1. Fréquence et horizon</a></li>
   <li><a href="#tendance-ou-saisonnalité" id="toc-tendance-ou-saisonnalité" class="nav-link" data-scroll-target="#tendance-ou-saisonnalité">2. Tendance ou saisonnalité</a></li>
   <li><a href="#fuite-temporelle" id="toc-fuite-temporelle" class="nav-link" data-scroll-target="#fuite-temporelle">3. Fuite temporelle</a></li>
@@ -7046,23 +7050,23 @@ display: none;
 
 <div class="quarto-title-meta">
 
-
-
-
+    
+  
+    
   </div>
-
+  
 
 
 </header>
 
 
 <section id="mode-demploi" class="level2">
-<h2 class="anchored" data-anchor-id="mode-demploi">Mode d’emploi</h2>
-<p>Répondez sans notes ni IA au premier essai. Consultez ensuite les rétroactions et créez une liste de trois notions à reprendre. Ce questionnaire est formatif et non évalué.</p>
+<h2 class="anchored" data-anchor-id="mode-demploi">Avant de commencer</h2>
+<p>Répondez une première fois sans notes ni IA. Ouvrez ensuite les réponses et notez trois notions à reprendre. Ce questionnaire ne compte pas dans la note du cours.</p>
 </section>
 <section id="fréquence-et-horizon" class="level2">
 <h2 class="anchored" data-anchor-id="fréquence-et-horizon">1. Fréquence et horizon</h2>
-<p>Une série mensuelle doit soutenir une commande livrée dans trois mois. Quel horizon minimal faut-il étudier?</p>
+<p>À la fin d’avril, un magasin doit fixer la quantité à commander pour juillet. Les ventes sont relevées par mois. Quel horizon faut-il utiliser pour évaluer les prévisions qui guideront cette commande?</p>
 <div class="callout callout-style-default callout-tip callout-titled" title="Réponse">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
@@ -7075,14 +7079,14 @@ display: none;
 </div>
 <div id="callout-1" class="callout-1-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Au moins trois mois. La cible et l’origine doivent aussi être précisées.</p>
+<p>Trois mois séparent la fin d’avril du mois de juillet. Il faut donc vérifier comment la méthode prévoit les ventes à trois mois d’horizon.</p>
 </div>
 </div>
 </div>
 </section>
 <section id="tendance-ou-saisonnalité" class="level2">
 <h2 class="anchored" data-anchor-id="tendance-ou-saisonnalité">2. Tendance ou saisonnalité</h2>
-<p>Les ventes augmentent progressivement depuis quatre ans et culminent chaque décembre. Nommez les deux structures.</p>
+<p>Les ventes augmentent progressivement depuis quatre ans et culminent chaque décembre. Comment distingueriez-vous la tendance du mouvement saisonnier sur un graphique?</p>
 <div class="callout callout-style-default callout-tip callout-titled" title="Réponse">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
@@ -7095,14 +7099,14 @@ display: none;
 </div>
 <div id="callout-2" class="callout-2-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Une tendance croissante et une saisonnalité annuelle avec niveau élevé en décembre.</p>
+<p>Comparez d’abord les mois de décembre entre eux pour voir si les ventes progressent d’une année à l’autre. Puis comparez décembre aux autres mois de chaque année pour repérer le sommet saisonnier.</p>
 </div>
 </div>
 </div>
 </section>
 <section id="fuite-temporelle" class="level2">
 <h2 class="anchored" data-anchor-id="fuite-temporelle">3. Fuite temporelle</h2>
-<p>Pourquoi une séparation aléatoire des mois est-elle inadéquate pour évaluer une prévision réelle?</p>
+<p>Pour tester une méthode sur les ventes de juin, une analyste l’a ajustée sur des mois tirés au hasard, dont juillet et août de la même année. Pourrait-elle reproduire cette démarche à la fin de mai?</p>
 <div class="callout callout-style-default callout-tip callout-titled" title="Réponse">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
@@ -7115,14 +7119,14 @@ display: none;
 </div>
 <div id="callout-3" class="callout-3-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Elle peut utiliser des mois futurs pour entraîner un modèle évalué sur des mois antérieurs et ne reproduit pas l’information disponible au point d’origine.</p>
+<p>Non. À la fin de mai, les ventes de juillet et d’août sont inconnues. Il faut refaire l’ajustement avec les données disponibles au plus tard à la fin de mai, puis comparer la prévision obtenue aux ventes de juin.</p>
 </div>
 </div>
 </div>
 </section>
 <section id="moyenne-mobile" class="level2">
 <h2 class="anchored" data-anchor-id="moyenne-mobile">4. Moyenne mobile</h2>
-<p>Que change une fenêtre de 12 semaines comparativement à une fenêtre de 4 semaines?</p>
+<p>On ajoute 12 commandes au relevé de la dernière semaine pour corriger un oubli. De combien la prévision augmente-t-elle si elle repose sur la moyenne des quatre dernières semaines? Et sur celle des douze dernières?</p>
 <div class="callout callout-style-default callout-tip callout-titled" title="Réponse">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
@@ -7135,14 +7139,14 @@ display: none;
 </div>
 <div id="callout-4" class="callout-4-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Elle lisse davantage et réagit plus lentement aux changements récents.</p>
+<p>La moyenne sur quatre semaines augmente de 3 commandes et celle sur douze semaines, d’une seule. La dernière semaine pèse trois fois plus dans la première moyenne.</p>
 </div>
 </div>
 </div>
 </section>
 <section id="mae-et-rmse" class="level2">
 <h2 class="anchored" data-anchor-id="mae-et-rmse">5. MAE et RMSE</h2>
-<p>Les erreurs absolues de la méthode A sont 0, 0, 0 et 20; celles de la méthode B sont 5, 5, 5 et 5. Calculez la MAE et la RMSE de chaque méthode. Quelle mesure distingue ici la grande erreur?</p>
+<p>Les erreurs absolues sont de 0, 0, 0 et 20 unités pour A, et de 5 unités à chacune des quatre dates pour B. Calculez la MAE et la RMSE de chaque méthode. Quelle mesure distingue ici la grande erreur?</p>
 <div class="callout callout-style-default callout-tip callout-titled" title="Réponse">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
@@ -7155,14 +7159,14 @@ display: none;
 </div>
 <div id="callout-5" class="callout-5-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Les deux MAE valent 5. La RMSE de A vaut 10 et celle de B vaut 5 : la RMSE distingue ici la grande erreur, car elle utilise les carrés des écarts. Une erreur maximale plus grande ne suffit toutefois pas, à elle seule, à garantir une RMSE plus élevée.</p>
+<p>Les deux méthodes s’écartent en moyenne de 5 unités en valeur absolue. Pour A, la RMSE vaut <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mrow><mn>400</mn><mi>/</mi><mn>4</mn></mrow></msqrt><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">\sqrt{400/4}=10</annotation></semantics></math> unités. Pour B, elle vaut <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mrow><mn>100</mn><mi>/</mi><mn>4</mn></mrow></msqrt><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">\sqrt{100/4}=5</annotation></semantics></math> unités. Les carrés donnent plus de poids à l’écart de 20 unités.</p>
 </div>
 </div>
 </div>
 </section>
 <section id="biais" class="level2">
 <h2 class="anchored" data-anchor-id="biais">6. Biais</h2>
-<p>Avec <code>erreur = observé - prévu</code>, un biais moyen positif indique quoi?</p>
+<p>Chaque jour pendant un mois, un magasin a comparé le nombre de commandes reçues à sa prévision. L’erreur moyenne est de +4 commandes, avec la convention « observé moins prévu ». Cela veut-il dire que le magasin a sous-estimé la demande de quatre commandes chaque jour?</p>
 <div class="callout callout-style-default callout-tip callout-titled" title="Réponse">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
@@ -7175,7 +7179,7 @@ display: none;
 </div>
 <div id="callout-6" class="callout-6-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Une tendance moyenne à sous-prévoir.</p>
+<p>On a prévu quatre commandes de moins que la demande réelle, en moyenne par jour. Certains jours, on a pu en prévoir trop. Le signe et la taille de chaque erreur restent inconnus.</p>
 </div>
 </div>
 </div>
@@ -7195,14 +7199,14 @@ display: none;
 </div>
 <div id="callout-7" class="callout-7-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Non pour sa valeur de février : elle n’est pas encore disponible à l’origine. On peut envisager une prévision ou un scénario pour cette valeur, ou une valeur passée déjà publiée, à condition de vérifier sa date de disponibilité et sa pertinence.</p>
+<p>À la fin de janvier, la valeur de février reste inconnue. On peut faire une prévision conditionnelle en indiquant quelle valeur on suppose pour février. On peut aussi ajuster un modèle qui utilise la dernière valeur publiée, en respectant son délai de publication à chaque date de prévision.</p>
 </div>
 </div>
 </div>
 </section>
 <section id="autocorrélation" class="level2">
 <h2 class="anchored" data-anchor-id="autocorrélation">8. Autocorrélation</h2>
-<p>Des résidus positifs sont fréquemment suivis de résidus positifs. Que suggère ce motif?</p>
+<p>L’ACF de résidus quotidiens montre une autocorrélation positive au retard 1, au-dessus de la bande indicative. Comment la liriez-vous? Que regarderiez-vous dans le registre avant de modifier le modèle?</p>
 <div class="callout callout-style-default callout-tip callout-titled" title="Réponse">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
@@ -7215,14 +7219,14 @@ display: none;
 </div>
 <div id="callout-8" class="callout-8-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Une autocorrélation positive et une structure temporelle non captée par le modèle.</p>
+<p>Un résidu supérieur à la moyenne tend à être suivi le lendemain d’un autre résidu supérieur à la moyenne. Examinez les dates des grands écarts et cherchez, par exemple, si plusieurs jours consécutifs correspondaient à une fermeture partielle. La barre seule ne permet pas d’en établir la cause.</p>
 </div>
 </div>
 </div>
 </section>
 <section id="classe-positive" class="level2">
 <h2 class="anchored" data-anchor-id="classe-positive">9. Classe positive</h2>
-<p>Dans une analyse de départ client, pourquoi faut-il définir explicitement la classe positive?</p>
+<p>Une entreprise cherche à repérer les clients qui vont la quitter. Quel événement doit-elle définir comme positif? À quoi correspond alors un faux négatif?</p>
 <div class="callout callout-style-default callout-tip callout-titled" title="Réponse">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-9-contents" aria-controls="callout-9" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
@@ -7235,14 +7239,14 @@ display: none;
 </div>
 <div id="callout-9" class="callout-9-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Les mesures comme sensibilité et précision dépendent de l’événement considéré positif. Ici, il s’agit normalement du départ à détecter.</p>
+<p>Le départ est l’événement positif. Un faux négatif est un client qui quitte l’entreprise alors que la règle ne l’avait pas signalé.</p>
 </div>
 </div>
 </div>
 </section>
 <section id="seuil" class="level2">
 <h2 class="anchored" data-anchor-id="seuil">10. Seuil</h2>
-<p>Quel effet général produit une diminution du seuil de classification?</p>
+<p>Une équipe signale les dossiers dont le score atteint le seuil. Elle abaisse ce seuil de 0,70 à 0,60 sur la même liste de dossiers. La sensibilité augmentera-t-elle nécessairement?</p>
 <div class="callout callout-style-default callout-tip callout-titled" title="Réponse">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-10-contents" aria-controls="callout-10" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
@@ -7255,14 +7259,14 @@ display: none;
 </div>
 <div id="callout-10" class="callout-10-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Davantage de cas sont classés positifs. La sensibilité augmente souvent, mais les faux positifs et la capacité nécessaire peuvent augmenter aussi.</p>
+<p>Les dossiers déjà signalés le restent. Si la liste contient des cas positifs, la sensibilité augmente seulement si au moins l’un d’eux a un score compris entre 0,60 inclus et 0,70 exclu. Si les nouvelles alertes sont toutes fausses, l’équipe aura plus de travail pour la même sensibilité.</p>
 </div>
 </div>
 </div>
 </section>
 <section id="exactitude-trompeuse" class="level2">
 <h2 class="anchored" data-anchor-id="exactitude-trompeuse">11. Exactitude trompeuse</h2>
-<p>Seulement 5 % des cas sont positifs. Une règle qui prédit toujours « négatif » obtient quelle exactitude et quelle sensibilité?</p>
+<p>Sur 100 dossiers, cinq présentent une anomalie. Une règle les classe tous comme normaux. Combien de dossiers classe-t-elle correctement? Quelle est sa sensibilité si l’anomalie est la classe positive?</p>
 <div class="callout callout-style-default callout-tip callout-titled" title="Réponse">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-11-contents" aria-controls="callout-11" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
@@ -7275,14 +7279,14 @@ display: none;
 </div>
 <div id="callout-11" class="callout-11-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Exactitude de 95 %, mais sensibilité de 0 %. La règle est inutile pour détecter les cas positifs.</p>
+<p>La règle classe correctement les 95 dossiers normaux. Son exactitude est donc de 95 %. Elle ne repère aucune des cinq anomalies, ce qui donne une sensibilité de 0/5, soit 0 %.</p>
 </div>
 </div>
 </div>
 </section>
 <section id="décision-finale" class="level2">
 <h2 class="anchored" data-anchor-id="décision-finale">12. Décision finale</h2>
-<p>Une méthode réduit la MAE de 2 %, mais double le coût de maintenance et exige une variable future incertaine. Formulez une décision prudente.</p>
+<p>Un fournisseur annonce une réduction de 2 % de la MAE. Son logiciel coûte deux fois plus cher à entretenir et son essai utilise la météo observée après la date de prévision. Quelle vérification demanderiez-vous avant de signer?</p>
 <div class="callout callout-style-default callout-tip callout-titled" title="Critères">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-12-contents" aria-controls="callout-12" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
@@ -7295,7 +7299,7 @@ display: none;
 </div>
 <div id="callout-12" class="callout-12-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>La réponse compare le gain à son incertitude et aux coûts. Elle peut retenir la méthode simple, demander une validation supplémentaire ou utiliser des scénarios plutôt que présenter le gain comme certain.</p>
+<p>Demandez un essai sur les mêmes nouvelles dates pour les deux méthodes, avec les bulletins météo disponibles au moment de prévoir. Si l’avantage se maintient, chiffrez ce qu’il fait économiser avant de le comparer au surcoût d’entretien. Une baisse de 2 % de la MAE ne donne pas, à elle seule, l’économie en dollars.</p>
 </div>
 </div>
 </div>
@@ -7400,7 +7404,7 @@ display: none;
     anchorJS.add('.anchored');
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
-        if (clz.startsWith('code-annotation-')) {
+        if (clz.startsWith('code-annotation-')) {                     
           return true;
         }
       }
@@ -7420,11 +7424,11 @@ display: none;
         button.setAttribute("data-bs-toggle", "tooltip");
         button.setAttribute("data-bs-placement", "left");
         button.setAttribute("data-bs-title", "Copié");
-        tooltip = new bootstrap.Tooltip(button,
-          { trigger: "manual",
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
             customClass: "code-copy-button-tooltip",
             offset: [0, -8]});
-        tooltip.show();
+        tooltip.show();    
       }
       setTimeout(function() {
         if (tooltip) {
@@ -7501,7 +7505,7 @@ display: none;
       if (onUntriggerFn) {
         config.onUntrigger = onUntriggerFn;
       }
-      window.tippy(el, config);
+      window.tippy(el, config); 
     }
     const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
     for (var i=0; i<noterefs.length; i++) {
@@ -7576,7 +7580,7 @@ display: none;
       tippyHover(xref, undefined, function(instance) {
         instance.disable();
         let url = xref.getAttribute('href');
-        let hash = undefined;
+        let hash = undefined; 
         if (url.startsWith('#')) {
           hash = url;
         } else {
@@ -7604,7 +7608,7 @@ display: none;
               if (note !== null) {
                 const html = processXRef(id, note);
                 instance.setContent(html);
-              }
+              } 
             }).finally(() => {
               instance.enable();
               instance.show();
@@ -7628,7 +7632,7 @@ display: none;
               }
               const html = processXRef(null, note);
               instance.setContent(html);
-            }
+            } 
           }).finally(() => {
             instance.enable();
             instance.show();
@@ -7668,7 +7672,7 @@ display: none;
               height = bottom - top;
             }
             if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it
+              // cook up a div (if necessary) and position it 
               let div = window.document.getElementById("code-annotation-line-highlight");
               if (div === null) {
                 div = window.document.createElement("div");
@@ -7794,7 +7798,7 @@ display: none;
   <div class="nav-footer">
     <div class="nav-footer-left">
 <p>MQT-2101 - Université Laval</p>
-</div>
+</div>   
     <div class="nav-footer-center">
        
     </div>

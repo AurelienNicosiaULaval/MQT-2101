@@ -13,7 +13,7 @@ Pondération : 40 %.
 - Matériel prévu : une feuille de référence personnelle manuscrite recto verso, de format lettre, et une calculatrice non connectée. La feuille peut contenir des formules, des définitions, des rappels et des exemples. Ces indications seront confirmées dans Brio avant l’examen.
 - Les raisonnements, unités et limites font partie de la réponse.
 
-Consultez le [calendrier du cours](../calendrier.llms.md) pour la séance d’examen. Les modalités pratiques sont précisées dans Brio.
+L’examen a lieu le lundi 14 décembre 2026, de 18 h 30 à 21 h 20. Cette date et cette plage horaire proviennent du département et sont confirmées dans Brio. Le local et la durée pédagogique définitive seront précisés avant l’examen.
 
 ## Structure de l’examen
 
@@ -44,9 +44,11 @@ Une réponse complète relie méthode, preuve et décision. Une mesure sans déf
 
 ## Préparation
 
+Le [module de préparation à l’examen final](../modules/preparation-examen-final/index.llms.md) réunit la synthèse, les démonstrations avec R, les mini-cas et la pratique individuelle. Le [laboratoire du mercredi 9 décembre](../modules/atelier-04-recapitulation/index.llms.md) est entièrement consacré à l’examen de pratique, de 8 h 30 à 11 h 20. Vous pouvez le faire individuellement ou en équipe. Le cahier vous sera remis sur papier, uniquement sur place.
+
 1.  Faire le [questionnaire formatif sur les séries et la classification](../evaluations/questionnaire-series-chronologiques.llms.md) sans aide au premier essai.
 2.  Reprendre la trace de chaque module 06 à 10.
-3.  Refaire l’atelier 04 avec une autre voie analytique.
+3.  Utiliser l’examen de pratique au laboratoire pour reprendre les raisonnements qui vous font hésiter.
 4.  Préparer la feuille de référence prévue pour l’examen en vérifiant que chaque formule est comprise.
 
 ## IA
